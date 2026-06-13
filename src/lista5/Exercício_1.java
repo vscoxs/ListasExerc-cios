@@ -1,0 +1,30 @@
+package lista5;
+
+public class Exercício_1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		
+		// Exercício 1 — Separando impressão
+		
+		mostrarTitulo();
+        mostrarMenu();
+
+    }
+
+    public static void mostrarTitulo() {
+
+        System.out.println("===============");
+        System.out.println(" SISTEMA");
+        System.out.println("===============");
+
+    }
+
+    public static void mostrarMenu() {
+
+        System.out.println("1 - Entrar");
+        System.out.println("2 - Sair");
+	}
+
+}
